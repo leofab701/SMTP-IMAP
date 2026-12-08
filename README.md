@@ -1,6 +1,6 @@
 # SMTP/IMAP Security Research Laboratory
 
-**Leonardo Fabio Sandoval Lozano — University of Central Florida (UCF), 2025**  
+**Leonardo Fabio Sandoval Lozano — University of Central Florida (UCF), 2025**
 Supporting infrastructure for the CAP 5150 research project *PGP vs. S/MIME: Can Stronger Email Security Reduce Phishing and Spam?*
 
 ## Overview
@@ -36,11 +36,11 @@ The experiment separates SMTP authentication, TLS server identity validation, an
 
 | Artifact | Purpose and status |
 | --- | --- |
-| [Server.docx](Server.docx) | Historical server documentation; not independently revalidated in this README revision |
+| [Server.docx](Server.docx) | Mail-server configuration documentation |
 | [alice_pub.asc](alice_pub.asc) | OpenPGP public-key artifact |
 | [ca.crt](ca.crt) | Lab CA certificate artifact |
 
-Seven historical zero-byte certificate, key and PKCS#12 placeholders have been removed from the current repository. Generate fresh lab identities for reproduction. The public-key and CA artifacts are historical lab materials, not production trust anchors.
+Generate fresh lab identities for reproduction. The public-key and CA artifacts are historical lab materials, not production trust anchors.
 
 ## Experimental workflow
 
@@ -60,14 +60,14 @@ The companion repository records TLS 1.3 and successful SMTP authentication in a
 
 - Do not deploy this historical lab configuration directly to a public-facing server.
 - Never commit real passwords, SMTP AUTH payloads, private keys, or PKCS#12 bundles. Base64 is encoding, not encryption.
-- Historical companion transcripts contain authentication material; rotate any still-valid credentials and sanitize logs before reuse or redistribution.
+- Authentication credentials in the current companion transcripts are redacted. Rotate any still-valid credentials exposed in earlier versions and sanitize logs before redistribution.
 - Generate fresh local secrets and certificates. Do not install the historical lab CA into a production trust store.
 - Require authenticated TLS, restrict relay permissions, and avoid bypassing certificate or public-key validation.
 - Review server documentation for embedded credentials, internal addresses and screenshots before sharing.
 
 ## Reproducibility limits
 
-This is an infrastructure documentation archive, not a packaged mail-server distribution. No automated installation scripts, complete machine-readable configuration, dependency lockfile, or end-to-end test suite are committed here. The server document and certificates have not been independently validated in this documentation revision, and no new deployment has been executed.
+This is an infrastructure documentation archive, not a packaged mail-server distribution. No automated installation scripts, complete machine-readable configuration, dependency lockfile, or end-to-end test suite are committed here.
 
 ## Research relevance
 
