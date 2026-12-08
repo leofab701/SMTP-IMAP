@@ -39,11 +39,8 @@ The experiment separates SMTP authentication, TLS server identity validation, an
 | [Server.docx](Server.docx) | Historical server documentation; not independently revalidated in this README revision |
 | [alice_pub.asc](alice_pub.asc) | OpenPGP public-key artifact |
 | [ca.crt](ca.crt) | Lab CA certificate artifact |
-| alice.crt, bob.crt | Empty certificate placeholders |
-| alice.key, bob.key | Empty private-key placeholders |
-| alice.p12, bob.p12, leo.p12 | Empty PKCS#12 placeholders |
 
-The listed placeholders are zero-byte files at the time of this documentation update. They are not functional certificates, private keys or identity bundles. The public-key and CA artifacts are historical lab materials, not production trust anchors.
+Seven historical zero-byte certificate, key and PKCS#12 placeholders have been removed from the current repository. Generate fresh lab identities for reproduction. The public-key and CA artifacts are historical lab materials, not production trust anchors.
 
 ## Experimental workflow
 
